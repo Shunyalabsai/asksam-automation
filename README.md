@@ -1,6 +1,10 @@
 # AskSam DS Automation
 
-Playwright E2E automation for **AskSam Expert Dashboard** and **CCOP (Copilot)** with a public GitHub Pages dashboard, optional Google Sheets reporting, VM cron runner, and failure email alerts.
+> **New owner? Start here → [docs/HANDOVER-GUIDE.md](docs/HANDOVER-GUIDE.md)** (workflow, runbooks, troubleshooting, open items).
+
+**Current scheduled purpose:** read-only health monitoring of AskSam v2 (`https://asksam.uwc.world`) — 10 API smokes (`TC_V2_01`–`10`) twice daily (04:00 + 17:00 IST) from a VM cron, with a GitHub Pages dashboard and failure-only email alerts.
+
+The repo also contains legacy Playwright UI/E2E specs (Expert Dashboard, CCOP) and older API packs (RAG v1, Clinical Notes, Assistant, ASR). They are **not on the schedule**; run them manually only. Do not use `npm test` for a quick check — it runs everything and sends a failure email. Use `npm run test:ds-api`.
 
 ## Quick start (local)
 
